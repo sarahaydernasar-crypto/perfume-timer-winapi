@@ -1,0 +1,24 @@
+#include "resource.h"
+#include <windows.h>
+
+MyDB DIALOG 50, 50, 250, 180
+STYLE DS_MODALFRAME | WS_CAPTION | WS_SYSMENU
+CAPTION "Perfume Advanced System"
+BEGIN
+    LISTBOX         IDD_LB1, 10, 10, 70, 80, LBS_NOTIFY | WS_VSCROLL | WS_BORDER | WS_TABSTOP
+    EDITTEXT        IDD_EB1, 90, 10, 150, 40, ES_MULTILINE | ES_READONLY | WS_BORDER
+    
+    PUSHBUTTON      "Scent Notes", IDD_NOTES, 90, 55, 60, 14
+    PUSHBUTTON      "Year", IDD_YEAR, 160, 55, 40, 14
+    
+    GROUPBOX        "Window Mode", -1, 10, 100, 70, 50
+    AUTORADIOBUTTON "Min", IDD_RB1, 15, 115, 40, 10, WS_GROUP
+    AUTORADIOBUTTON "Max", IDD_RB2, 15, 130, 40, 10
+    
+    AUTOCHECKBOX    "Show Timer", IDD_CB1, 90, 100, 60, 10
+    SCROLLBAR       ID_SB1, 230, 100, 10, 50, SBS_VERT
+    
+    PUSHBUTTON      "Start Timer", IDD_START, 90, 130, 60, 14
+    PUSHBUTTON      "Delete", IDD_DELETE, 160, 130, 40, 14
+    PUSHBUTTON      "Close", IDCANCEL, 190, 160, 50, 14
+END

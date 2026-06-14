@@ -1,0 +1,12 @@
+#define IDD_MYDB     100
+#define IDD_LB1      101
+#define IDD_EB1      102
+#define IDD_NOTES    103
+#define IDD_YEAR     104
+#define IDD_START    105
+#define IDD_CB1      106
+#define IDD_RB1      107
+#define IDD_RB2      108
+#define ID_SB1       109
+#define ID_TIMER1    200
+#define IDD_DELETE   110
